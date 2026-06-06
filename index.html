@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Revivex x WHOOP</title>
+    <meta
+      name="description"
+      content="A simple product overview showing how Revivex integrates WHOOP recovery, sleep, strain, and workout data into a personalized daily health experience."
+    />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">WHOOP Integration Overview</p>
+          <h1>Revivex turns WHOOP signals into a daily plan.</h1>
+          <p class="lede">
+            Revivex connects to WHOOP to read recovery, sleep, strain, and workout
+            data, then translates those signals into personalized recommendations
+            across four areas: Train, Fuel, Recover, and Sleep.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#screens">View App Screens</a>
+            <a class="button button-secondary" href="#flow">See Integration Flow</a>
+          </div>
+        </div>
+
+        <div class="hero-panel">
+          <div class="stat-card">
+            <span class="stat-label">WHOOP Data Used</span>
+            <strong>Recovery, Sleep, Strain, Workouts</strong>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Primary UX Outcome</span>
+            <strong>Actionable daily guidance, not raw numbers</strong>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Experience Shape</span>
+            <strong>Dashboard + coaching surfaces + connected profile</strong>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section class="section" id="flow">
+          <div class="section-heading">
+            <p class="eyebrow">Integration Flow</p>
+            <h2>How WHOOP data appears inside Revivex</h2>
+          </div>
+
+          <div class="flow-grid">
+            <article class="flow-card">
+              <span class="flow-step">01</span>
+              <h3>Connect WHOOP</h3>
+              <p>
+                Users connect their WHOOP account from onboarding or profile
+                settings using OAuth.
+              </p>
+            </article>
+            <article class="flow-card">
+              <span class="flow-step">02</span>
+              <h3>Sync health signals</h3>
+              <p>
+                Revivex reads recovery, sleep performance, HRV, resting heart
+                rate, strain, and recent workouts.
+              </p>
+            </article>
+            <article class="flow-card">
+              <span class="flow-step">03</span>
+              <h3>Interpret readiness</h3>
+              <p>
+                The app converts WHOOP metrics into a simple readiness picture:
+                what the body can handle today and what it needs next.
+              </p>
+            </article>
+            <article class="flow-card">
+              <span class="flow-step">04</span>
+              <h3>Deliver a plan</h3>
+              <p>
+                Users receive tailored recommendations for training, recovery
+                rituals, sleep timing, and next-best actions.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="section-heading narrow">
+            <p class="eyebrow">WHOOP Data In Use</p>
+            <h2>Key application touchpoints</h2>
+          </div>
+
+          <div class="touchpoints">
+            <article class="touchpoint">
+              <h3>Recovery</h3>
+              <p>
+                WHOOP recovery powers daily readiness, training intensity, and
+                rest-day guidance.
+              </p>
+            </article>
+            <article class="touchpoint">
+              <h3>Sleep</h3>
+              <p>
+                WHOOP sleep metrics inform bedtime targets, sleep need, and
+                wind-down recommendations.
+              </p>
+            </article>
+            <article class="touchpoint">
+              <h3>Strain</h3>
+              <p>
+                Daily strain is used to calibrate how hard a user should push,
+                sustain, or back off.
+              </p>
+            </article>
+            <article class="touchpoint">
+              <h3>Workouts</h3>
+              <p>
+                Recent WHOOP workouts give Revivex context on accumulated load
+                and session history.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section" id="screens">
+          <div class="section-heading">
+            <p class="eyebrow">UX Screens</p>
+            <h2>Current Revivex concepts showing WHOOP inside the product</h2>
+          </div>
+
+          <div class="gallery">
+            <figure class="shot shot-large">
+              <img
+                src="./screenshots/581D146E-E7C5-4598-B5A7-D09E945026E7_1_102_o.jpeg"
+                alt="Revivex hub screen with a seven-day recovery card powered by WHOOP metrics."
+              />
+              <figcaption>
+                Hub screen: WHOOP recovery, HRV, strain, sleep, and heart rate
+                summarized into a single daily status view.
+              </figcaption>
+            </figure>
+
+            <figure class="shot">
+              <img
+                src="./screenshots/A614BBF6-FE34-470F-BFA7-9D75435B0B40_1_102_o.jpeg"
+                alt="Revivex train screen using recovery to suggest a lower-intensity day."
+              />
+              <figcaption>
+                Train: daily movement guidance adapts to WHOOP recovery and load.
+              </figcaption>
+            </figure>
+
+            <figure class="shot">
+              <img
+                src="./screenshots/5463D386-67A3-4BCD-B198-D61A5E32E7A6_4_5005_c.jpeg"
+                alt="Revivex restore screen with sleep plan and recovery protocol."
+              />
+              <figcaption>
+                Restore: sleep plan and recovery rituals are shaped by WHOOP sleep
+                need and readiness.
+              </figcaption>
+            </figure>
+
+            <figure class="shot">
+              <img
+                src="./screenshots/B8BD5FDE-B383-429E-AD01-7D8455AE796E_4_5005_c.jpeg"
+                alt="Revivex insights screen showing adaptive suggestions based on WHOOP data."
+              />
+              <figcaption>
+                Insights: recommendations evolve as more WHOOP patterns are
+                captured.
+              </figcaption>
+            </figure>
+
+            <figure class="shot">
+              <img
+                src="./screenshots/65276A41-BEF3-44D2-AFBE-84DE8CF99A44_1_102_o.jpeg"
+                alt="Revivex profile view showing connected WHOOP account status."
+              />
+              <figcaption>
+                Profile: users can see their WHOOP connection state inside the app.
+              </figcaption>
+            </figure>
+
+            <figure class="shot">
+              <img
+                src="./screenshots/F48E69BD-5809-429D-BB1F-50091A7AEB45_4_5005_c.jpeg"
+                alt="Revivex AI-style coaching screen summarizing current state and next steps."
+              />
+              <figcaption>
+                Coaching layer: WHOOP data is translated into plain-language health
+                guidance.
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="section-heading narrow">
+            <p class="eyebrow">Submission Summary</p>
+            <h2>What this demonstrates for WHOOP review</h2>
+          </div>
+
+          <div class="summary-card">
+            <p>
+              Revivex does not use WHOOP as a passive data display. The
+              integration is central to the user experience: WHOOP recovery,
+              sleep, strain, and workout data directly shape daily recommendations,
+              readiness scoring, and personalized health guidance throughout the
+              app.
+            </p>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
